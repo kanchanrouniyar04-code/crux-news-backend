@@ -1,0 +1,11 @@
+UdghoshFetcher:
+ module: Fetcher.custom_scrapers.udghosh 
+ class: UdghoshFetcher
+
+OBRSSFetcher:
+ module: Fetcher.custom_rss.ourbiratnagar
+ class: OBRSSFetcher
+
+BBCRSSFetcher:
+ module: Fetcher.custom_rss.bbc 
+ class: BBCRSSFetcher

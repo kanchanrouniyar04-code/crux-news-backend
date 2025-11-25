@@ -1,0 +1,8 @@
+Place models here
+-->bart-large-cnn
+-->nltk
+-->paraphrase-MiniLM-L3-v2
+-->GenzNepal/mt5-summarize-nepali
+-->cardiffnlp/twitter-roberta-base-sentiment
+-->custom fine tuned google-bert/bert-base-multilingual-cased
+on dataset https://www.kaggle.com/datasets/sameerwagle/sentimentanalysisnepalidataset?resource=download&select=final_preprocessed_012.csv
